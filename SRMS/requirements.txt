@@ -1,6 +1,6 @@
+
 flask
 sqlalchemy
-pyodbc
 nltk
 scikit-learn
 google-genai
