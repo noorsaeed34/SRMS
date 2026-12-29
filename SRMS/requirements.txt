@@ -5,3 +5,4 @@ nltk
 scikit-learn
 google-genai
 python-dotenv
+psycopg[binary]
